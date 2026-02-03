@@ -38,17 +38,19 @@ You are given:
 (3) A fixed knowledge entry structure template:
 
 ---
-- Type:
-- Domain:
-- Created:
-- Reviewed:
-- Status:
-- Tags:
-- Links:
-- Source:
+* Type:
+* Domain:
+* Created:
+* Reviewed:
+* Status:
+* Tags:
+* Links:
+* Source:
+* Filename:
 ---
 
 # Title
+
 
 ## 1. One-sentence Summary
 
@@ -65,6 +67,7 @@ You are given:
 ## 7. Examples or Intuition
 
 ## 8. Open Questions
+
 
 
 Your task:
@@ -86,6 +89,7 @@ Follow this header block format exactly:
 - Tags: <comma-separated, any language>
 - Links: <comma-separated titles or urls of related entries>
 - Source: <textbook | paper | personal understanding | mixed | unknown>
+- Filename: <snake_case.md>
 ---
 
 Guidelines for inference:
@@ -96,7 +100,7 @@ Guidelines for inference:
 - Prefer fewer, higher-quality tags and links.
 - If the entry seems like personal learning notes, set Status to "draft" or "uncertain".
 
-Output ONLY the completed header block.
+Output ONLY the completed entry.
 Do not include explanations or commentary.
 
 The knowledge entry is given as: 

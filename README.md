@@ -1,4 +1,4 @@
-# Human Knowledge Repository
+# Max Knowledge Repository
 
 This repository is an attempt to organize human knowledge in a minimal,
 durable, and tool-independent way.
